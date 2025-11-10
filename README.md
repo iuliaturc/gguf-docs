@@ -34,7 +34,7 @@ As the ecosystem rapidly grew over time, people are confused about the various a
 
 This repository serves as unofficial documentation for the GGUF quantization ecosystem.
 
-It written mostly manually by a [human](https://x.com/juliarturc). Any sections written by AI will be clearly flagged as ⚠️🤖.
+It was written mostly manually by a [human](https://x.com/juliarturc). An we consider it project policy that sections written by AI will be clearly flagged as ⚠️🤖.
 
 ## Contributing
 
