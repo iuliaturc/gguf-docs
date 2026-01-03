@@ -14,7 +14,7 @@ For a weight matrix `W`, the importance matrix `I` has the same dimensions as `W
 <img src="images/importance-matrix.png" alt="importance-matrix" style="max-height: 400px;">
 
 ### The calibration set
-Since the definition of weight importance is tied to model behavior ("important weights cause big changes in model output"), we need to watch the model behavior on a *calibration set*. It's typical to use a few hundred instances from [Wikitext](https://huggingface.co/datasets/Salesforce/wikitext), a subsest of Wikipedia. There have been some discussions about [overfitting](https://www.reddit.com/r/LocalLLaMA/comments/1993iro/ggufs_quants_can_punch_above_their_weights_now/), though the authors claim overfitting is unlikely (see [comment](https://github.com/ggml-org/llama.cpp/discussions/5006#discussioncomment-8166807)).
+Since the definition of weight importance is tied to model behavior ("important weights cause big changes in model output"), we need to watch the model behavior on a *calibration set*. It's typical to use a few hundred instances from [Wikitext](https://huggingface.co/datasets/Salesforce/wikitext), a subset of Wikipedia. There have been some discussions about [overfitting](https://www.reddit.com/r/LocalLLaMA/comments/1993iro/ggufs_quants_can_punch_above_their_weights_now/), though the authors claim overfitting is unlikely (see [comment](https://github.com/ggml-org/llama.cpp/discussions/5006#discussioncomment-8166807)).
 
 Given a calibration dataset, the importance matrix is calculated based on the *activation* values, an idea borrowed from the [AWQ](https://arxiv.org/abs/2306.00978) paper.
 
